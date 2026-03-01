@@ -1,0 +1,46 @@
+{
+  "character": {
+    "name": "Girl",
+    "type": "girl",
+    "baseAttributes": {
+      "maxHealth": 100,
+      "currentHealth": 100,
+      "attackPower": 20,
+      "defense": 5,
+      "moveSpeed": 200,
+      "attackSpeed": 1.0,
+      "criticalChance": 0.1,
+      "criticalDamage": 1.5
+    },
+    "controls": {
+      "moveUp": ["ARROW_UP", "KEY_W"],
+      "moveDown": ["ARROW_DOWN", "KEY_S"],
+      "moveLeft": ["ARROW_LEFT", "KEY_A"],
+      "moveRight": ["ARROW_RIGHT", "KEY_D"],
+      "attack1": ["KEY_J"],
+      "attack2": ["KEY_K"]
+    },
+    "animations": {
+      "idle": "girl_idle",
+      "run": "girl_run",
+      "attack1": "girl_attack1",
+      "attack2": "girl_attack2",
+      "hurt": "girl_hurt",
+      "dead": "girl_dead"
+    },
+    "skills": {
+      "attack1": {
+        "name": "普通攻击1",
+        "damage": 15,
+        "cooldown": 0.5,
+        "animation": "girl_attack1"
+      },
+      "attack2": {
+        "name": "普通攻击2",
+        "damage": 25,
+        "cooldown": 0.8,
+        "animation": "girl_attack2"
+      }
+    }
+  }
+}

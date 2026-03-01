@@ -1,0 +1,155 @@
+[
+  {
+    "__type__": "cc.AnimationClip",
+    "_name": "girl_attack2",
+    "_objFlags": 0,
+    "__editorExtras__": {
+      "embeddedPlayerGroups": [
+        {
+          "key": "1772378445725",
+          "name": "animation-clip",
+          "type": "animation-clip"
+        }
+      ]
+    },
+    "_native": "",
+    "sample": 60,
+    "speed": 1,
+    "wrapMode": 1,
+    "enableTrsBlending": false,
+    "_duration": 0.85,
+    "_hash": 500763545,
+    "_tracks": [
+      {
+        "__id__": 1
+      }
+    ],
+    "_exoticAnimation": null,
+    "_events": [],
+    "_embeddedPlayers": [
+      {
+        "__id__": 6
+      }
+    ],
+    "_additiveSettings": {
+      "__id__": 8
+    },
+    "_auxiliaryCurveEntries": []
+  },
+  {
+    "__type__": "cc.animation.ObjectTrack",
+    "_binding": {
+      "__type__": "cc.animation.TrackBinding",
+      "path": {
+        "__id__": 2
+      },
+      "proxy": null
+    },
+    "_channel": {
+      "__id__": 4
+    }
+  },
+  {
+    "__type__": "cc.animation.TrackPath",
+    "_paths": [
+      {
+        "__id__": 3
+      },
+      "spriteFrame"
+    ]
+  },
+  {
+    "__type__": "cc.animation.ComponentPath",
+    "component": "cc.Sprite"
+  },
+  {
+    "__type__": "cc.animation.Channel",
+    "_curve": {
+      "__id__": 5
+    }
+  },
+  {
+    "__type__": "cc.ObjectCurve",
+    "_times": [
+      0,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.25,
+      0.3333333333333333,
+      0.4166666666666667,
+      0.5,
+      0.5833333333333334,
+      0.6666666666666666,
+      0.75,
+      0.8333333333333334
+    ],
+    "_values": [
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@164b3",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@50942",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@185db",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@5ba13",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@54e68",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@5e565",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@f7184",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@0d509",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@4ed4a",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@59938",
+        "__expectedType__": "cc.SpriteFrame"
+      },
+      {
+        "__uuid__": "444e8b48-4c05-40d5-bfdb-d6f629dc5e6b@4775b",
+        "__expectedType__": "cc.SpriteFrame"
+      }
+    ]
+  },
+  {
+    "__type__": "cc.animation.EmbeddedPlayer",
+    "__editorExtras__": {
+      "group": "1772378445725"
+    },
+    "begin": 0,
+    "end": 0.85,
+    "reconciledSpeed": false,
+    "playable": {
+      "__id__": 7
+    }
+  },
+  {
+    "__type__": "cc.animation.EmbeddedAnimationClipPlayable",
+    "path": "",
+    "clip": null
+  },
+  {
+    "__type__": "cc.AnimationClipAdditiveSettings",
+    "enabled": false,
+    "refClip": null
+  }
+]

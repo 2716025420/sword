@@ -1,0 +1,52 @@
+{
+  "player": {
+    "baseAttributes": {
+      "maxHealth": 100,
+      "currentHealth": 100,
+      "attackPower": 20,
+      "defense": 5,
+      "moveSpeed": 200,
+      "attackSpeed": 1.0,
+      "criticalChance": 0.1,
+      "criticalDamage": 1.5
+    },
+    "skills": {
+      "attack1": {
+        "name": "普通攻击1",
+        "damage": 15,
+        "cooldown": 0.5,
+        "key": "J",
+        "animation": "girl_attack1"
+      },
+      "attack2": {
+        "name": "普通攻击2", 
+        "damage": 25,
+        "cooldown": 0.8,
+        "key": "K",
+        "animation": "girl_attack2"
+      },
+      "special1": {
+        "name": "特殊攻击1",
+        "damage": 40,
+        "cooldown": 2.0,
+        "key": "Z",
+        "animation": "girl_attack1"
+      },
+      "special2": {
+        "name": "特殊攻击2",
+        "damage": 60,
+        "cooldown": 3.0,
+        "key": "X",
+        "animation": "girl_attack2"
+      }
+    },
+    "animations": {
+      "idle": "girl_idle",
+      "run": "girl_run",
+      "attack1": "girl_attack1",
+      "attack2": "girl_attack2",
+      "hurt": "girl_hurt",
+      "dead": "girl_dead"
+    }
+  }
+}
